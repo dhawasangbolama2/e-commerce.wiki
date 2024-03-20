@@ -10,11 +10,11 @@
 * Open the Project in IntelliJ IDEA.
 * Start the project.
 
-#Database Integration
-*Configure application to connect to db in the application.properties.
-*Create all entities with its necessary columns (user, admin, product, product category, cart and order).
-*Use JPA annotations to define the mappping between java objects and database tables.
-*Define repository interfaces that extend Spring Data JPA repositories for performing CRUD (Create, Read, Update, Delete).
-*Implement the business logic for interacting with the database. This involves using repository methods to save, update, retrieve, and delete data.
+# Database Integration
+* Configure application to connect to db in the application.properties.
+* Create all entities with its necessary columns (user, admin, product, product category, cart and order).
+* Use JPA annotations to define the mappping between java objects and database tables.
+* Define repository interfaces that extend Spring Data JPA repositories for performing CRUD (Create, Read, Update, Delete).
+* Implement the business logic for interacting with the database. This involves using repository methods to save, update, retrieve, and delete data.
 
  
