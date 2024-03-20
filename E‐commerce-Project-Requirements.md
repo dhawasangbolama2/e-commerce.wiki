@@ -45,21 +45,26 @@ Create endpoints for adding, retrieving, updating, and deleting products and cat
 4. User Authentication and Authorization:
 Implement user authentication to secure access to the application.
 Set up authorization mechanisms to control user actions based on roles (e.g., user, admin). Secure endpoints to ensure that only authorized users can perform certain operations.
-5. Cart Functionality APIs:
 
+5. Cart Functionality APIs:
 Develop APIs for cart functionality, including adding items, removing items, updating quantities, and calculating totals.
 Ensure that the APIs interact seamlessly with the database to reflect changes in the user's cart.
+
 6. Checkout Process APIs:
 Implement APIs for the checkout process, including order creation, payment integration, and order confirmation.
 Integrate with payment gateways (e.g., Stripe, PayPal) for processing payments securely.
+
 7. Validation and Error Handling:
 Implement proper input validation for all API endpoints to ensure data integrity. Implement thorough error handling mechanisms to provide meaningful error responses to clients.
 Consider global exception handling to catch and handle unexpected errors.
+
 8. Security Measures:
 Implement secure coding practices to prevent common security vulnerabilities (e.g., SQL injection, cross-site scripting).
 Utilize HTTPS to encrypt data in transit.
 Keep sensitive information, such as API keys and passwords, secure through proper encryption and storage practices.
+
 9. Documentation:
 Generate comprehensive API documentation using tools like Swagger to facilitate frontend development and third-party integrations.
+
 10. Testing:
 Implement unit testing and integration testing for backend components. Ensure that all APIs function as expected under various scenarios.
