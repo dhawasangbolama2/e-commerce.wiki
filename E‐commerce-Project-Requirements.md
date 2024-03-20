@@ -29,13 +29,16 @@ Display meaningful error messages to users when issues occur, ensuring a positiv
  11. Redux/Context for State Management:
 If using Redux, set up actions, reducers, and a store to manage the application's state.
 If using Context API, create a context provider to manage and distribute the state to components that need it.
+
 Backend
 1. Java and Spring Boot Setup:
 Use Java as the programming language.
 Choose a suitable Java framework, such as Spring Boot, to facilitate the development of RESTful APIs.
+
 2. Database Integration:
 Implement a relational database to store essential data, including product information, cart items, wishlist items, and user details.
 Utilize an Object-Relational Mapping (ORM) tool like Hibernate to map Java objects to database entities.
+
 3. Product Management System:
 Develop a product management system that allows CRUD operations for products and categories.
 Create endpoints for adding, retrieving, updating, and deleting products and categories. Ensure proper validation of input data during CRUD operations.
